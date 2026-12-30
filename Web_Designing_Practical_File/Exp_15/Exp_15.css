@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f4f2ee; color: #26332e; font-family: "Segoe UI", Arial, sans-serif; }
+.gallery-page { width: min(1120px, calc(100% - 2rem)); margin: 0 auto; padding: 3rem 0 1.5rem; }
+.gallery-heading { text-align: center; margin-bottom: 2rem; }
+.gallery-heading h1 { margin: 0.2rem 0; font-family: Georgia, serif; font-size: clamp(2.2rem, 6vw, 4rem); }
+.gallery-heading p { color: #66736b; }
+.gallery-heading .eyebrow { color: #637d68; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.18em; }
+.gallery { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.gallery-item { position: relative; overflow: hidden; min-height: 220px; margin: 0; border-radius: 12px; background: #d6ded7; }
+.gallery-item img { display: block; width: 100%; height: 100%; min-height: 220px; object-fit: cover; transition: transform 250ms ease; }
+.gallery-item:hover img { transform: scale(1.04); }
+.gallery-item figcaption { position: absolute; right: 0; bottom: 0; left: 0; padding: 1.5rem 1rem 0.8rem; color: white; font-weight: 600; background: linear-gradient(transparent, #101b18bb); }
+.gallery-page footer { padding-top: 1.5rem; color: #66736b; text-align: center; font-size: 0.9rem; }
+@media (max-width: 760px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .gallery { grid-template-columns: 1fr; } .gallery-item, .gallery-item img { min-height: 260px; } }

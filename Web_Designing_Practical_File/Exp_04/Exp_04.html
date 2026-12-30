@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 04 - Image Alignment</title>
+  <style>
+    body { max-width: 900px; margin: 2rem auto; padding: 0 1rem; font-family: Arial, sans-serif; line-height: 1.6; }
+    .aligned-image { width: min(42%, 320px); height: 220px; object-fit: cover; border-radius: 12px; }
+    .left { float: left; margin: 0 1rem 0.75rem 0; }
+    .right { float: right; margin: 0 0 0.75rem 1rem; }
+    .clear { clear: both; }
+  </style>
+</head>
+<body>
+  <h1>Inserting and Aligning Images</h1>
+  <h2>Image aligned to the left</h2>
+  <img class="aligned-image left" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Sunlit mountain valley">
+  <p>This image is aligned to the left using the CSS <code>float</code> property. Text flows beside it, and the margin gives the paragraph some breathing room. The image scales down on smaller screens and keeps its proportions with <code>object-fit</code>.</p>
+  <p class="clear">The next example starts below the floated image.</p>
+  <h2>Image aligned to the right</h2>
+  <img class="aligned-image right" src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Lake reflecting mountains at sunset">
+  <p>This image is aligned to the right. Float-based alignment is useful for a simple demonstration; modern page layouts are usually built with Flexbox or Grid.</p>
+  <p class="clear">End of image alignment example.</p>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 08 - Student Information Table</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 1.5rem; }
+    table { width: min(100%, 850px); border: 2px solid #263b55; border-spacing: 5px; background: #dce6f0; }
+    th, td { border: 1px solid #718096; padding: 12px; background: white; text-align: left; }
+    thead th { background: #244b70; color: white; text-align: center; }
+    caption { font-size: 1.4rem; font-weight: bold; padding: 0.75rem; }
+  </style>
+</head>
+<body>
+  <table>
+    <caption>Student Information</caption>
+    <thead>
+      <tr><th colspan="4">Class 10 - Student Record</th></tr>
+      <tr><th scope="col">Roll No.</th><th scope="col">Name</th><th scope="col">Subject</th><th scope="col">Marks</th></tr>
+    </thead>
+    <tbody>
+      <tr><td rowspan="2">101</td><td rowspan="2">Aarav Sharma</td><td>Mathematics</td><td>92</td></tr>
+      <tr><td>Science</td><td>89</td></tr>
+      <tr><td rowspan="2">102</td><td rowspan="2">Mira Patel</td><td>Mathematics</td><td>95</td></tr>
+      <tr><td>Science</td><td>94</td></tr>
+      <tr><td colspan="3"><strong>Class average</strong></td><td>92.5</td></tr>
+    </tbody>
+  </table>
+  <p>This table demonstrates <code>rowspan</code>, <code>colspan</code>, CSS cell padding, and CSS cell spacing.</p>
+</body>
+</html>

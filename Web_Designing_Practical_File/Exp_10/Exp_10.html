@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 10 - Contact Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #eef4f7; padding: 1rem; }
+    form { max-width: 520px; margin: 1rem auto; background: white; padding: 1.5rem; border-radius: 10px; }
+    label { display: block; margin: 0.8rem 0 0.35rem; }
+    input[type="text"], input[type="email"], textarea { box-sizing: border-box; width: 100%; padding: 0.65rem; border: 1px solid #9aabb5; border-radius: 5px; }
+    .option { display: inline-flex; align-items: center; gap: 0.35rem; margin: 0.4rem 1rem 0.4rem 0; }
+    button { background: #087e8b; color: white; border: 0; padding: 0.7rem 1.2rem; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <form action="#" method="get">
+    <h1>Contact Us</h1>
+    <label for="name">Name</label><input id="name" name="name" type="text" required>
+    <label for="contact-email">Email</label><input id="contact-email" name="email" type="email" required>
+    <fieldset>
+      <legend>Preferred reply method</legend>
+      <label class="option"><input type="radio" name="reply" value="email" checked> Email</label>
+      <label class="option"><input type="radio" name="reply" value="phone"> Phone</label>
+    </fieldset>
+    <label class="option"><input type="checkbox" name="newsletter"> Send me occasional updates</label>
+    <label for="message">Message</label><textarea id="message" name="message" rows="4" required></textarea>
+    <p><button type="submit">Send message</button></p>
+  </form>
+</body>
+</html>
